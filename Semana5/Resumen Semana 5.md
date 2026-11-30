@@ -1,7 +1,7 @@
 # Semana 5: Procesamiento digital de señales y pantallas LCD
  
 **Asignatura:** Sistemas Digitales  
-**Unidad 1:** Microcontroladores para sistemas embebidos  
+**Unidad 2:** Microcontroladores para sistemas embebidos  
 **Tema:** Procesamiento de señales y manejo de pantallas LCD con ESP32
  
 ---
